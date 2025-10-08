@@ -46,3 +46,5 @@ async function salvar(e){
     }
 }
 frmCadastro.addEventListener("submit",salvar);
+
+console.log('oi')
